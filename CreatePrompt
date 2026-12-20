@@ -1,0 +1,8 @@
+Read `docs/ARCHITECTURE.md`, `docs/SPEC.md`, and `docs/CONTRACTS.md` for context, then implement ONLY `docs/milestones/mXX-<name>.md`.
+
+Strict execution rules:
+1. Follow every **Look, Feel, Behavior, and Functionality** spec verbatim—do not invent alternative layouts, colors, animation timings, Rust structs, or crate versions.
+2. Preserve all **Performance Guardrails** and `// DO NOT SIMPLIFY` code snippets verbatim—do not refactor them into slower defaults (e.g., do not replace binary IPC with JSON arrays or remove virtualization/buffer reuse).
+3. Execute the milestone's Step-by-Step Build Order sequentially.
+4. Run `cargo check` (and frontend build/typecheck) after wiring the backend and fix all warnings/errors before finishing.
+5. Verify every item in the milestone's Acceptance Criteria checklist and report any deviations.
